@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
@@ -168,6 +169,8 @@ cython_debug/
 tempCodeRunnerFile.py
 .cph
 =======
+=======
+>>>>>>> cp/main
 # Prerequisites
 *.d
 
@@ -204,7 +207,11 @@ tempCodeRunnerFile.py
 #VSCode
 .vscode
 
+<<<<<<< HEAD
 
 #tempCodeRunnerFile.cpp
 tempCodeRunnerFile.cpp
 >>>>>>> cpp/main
+=======
+.cph/
+>>>>>>> cp/main
